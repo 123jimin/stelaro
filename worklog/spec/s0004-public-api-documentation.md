@@ -38,7 +38,7 @@ paths = ["packages/*/src/**"]
 - `@see` and inline cross-references use `{@link Name}`.
   - Parameter descriptions are self-contained and use no links.
 - Every export has exactly one final `@category`.
-  - Core categories are `Application`, `Component`, `Configuration`, `Data`, `Errors`, `Fluent FS`, and `Utility`.
+  - Core categories are `Application`, `Component`, `Configuration`, `Data`, `Errors`, `Fluent FS`, `Testing`, and `Utility`.
 
 ## Constraints
 

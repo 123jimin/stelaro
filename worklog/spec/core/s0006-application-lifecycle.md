@@ -127,6 +127,11 @@ function createApplication(definition: ApplicationDefinition, options?: Applicat
 - Signal handling MUST preserve the application's own `stop()` error handling.
   - Attaching in an environment without signals MUST be a no-op or report an error without crashing.
 
+## Testing runtime integration
+
+- The `@jiminp/stelaro/testing` helpers (s0024) reuse this specification's component registration, lifecycle state machine, hook call scoping, and dispatch contracts.
+- Internal runtime wiring MAY supply in-memory configuration/secrets loaders and custom `DataAccess` factories for test runtimes without altering the public `createApplication` signature or default behavior.
+
 ## Anticipated changes
 
 - Gateway registration may be specified separately.
